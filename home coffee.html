@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coffee Time - Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(120deg,#6f4e37,#c4a484);
+color:white;
+}
+
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:rgba(0,0,0,0.3);
+}
+
+nav h2{
+letter-spacing:2px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffd7a8;
+}
+
+
+.hero{
+height:85vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+padding:12px 30px;
+border:none;
+background:#3e2723;
+color:white;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+background:#1b1b1b;
+}
+
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+padding:30px;
+border-radius:15px;
+width:220px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+
+footer{
+text-align:center;
+padding:15px;
+background:rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>CoffeeTime</h2>
+<div>
+<a href="home coffee.html">Home</a>
+<a href="menu coffee.html">Menu</a>
+<a href="about coffee.html">About</a>
+<a href="login coffee.html">Logout</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Welcome to Coffee Time ☕</h1>
+<p>Enjoy your favorite coffee anytime</p>
+<button class="btn" onclick="showMessage()">Explore</button>
+</section>
+
+<section class="cards">
+<div class="card">☕ Fresh Coffee</div>
+<div class="card">🍰 Sweet Desserts</div>
+<div class="card">🌿 Organic Beans</div>
+</section>
+
+
+
+<script>
+function showMessage(){
+alert("Welcome to Coffee Time ☕");
+}
+</script>
+
+</body>
+</html>

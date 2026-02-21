@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coffee Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(120deg,#6f4e37,#c4a484);
+}
+
+
+.login-box{
+background:rgba(0,0,0,0.35);
+padding:35px;
+border-radius:20px;
+width:300px;
+text-align:center;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.login-box h2{
+margin-bottom:20px;
+letter-spacing:2px;
+}
+
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:12px;
+outline:none;
+}
+
+
+button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:25px;
+background:#3e2723;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#1b1b1b;
+transform:scale(1.05);
+}
+
+
+#msg{
+margin-top:15px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+<h2>☕ Coffee Login</h2>
+
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+</div>
+
+<script>
+function login(){
+
+let u=document.getElementById("user").value;
+let p=document.getElementById("pass").value;
+
+if(u==="admin" && p==="1234"){
+
+document.getElementById("msg").innerHTML="Login Success ☕";
+document.getElementById("msg").style.color="lightgreen";
+
+/* redirect after 1 second */
+setTimeout(()=>{
+window.location.href="home coffee.html";
+},1000);
+
+}
+else{
+document.getElementById("msg").innerHTML="Wrong username or password";
+document.getElementById("msg").style.color="salmon";
+}
+
+}
+</script>
+
+</body>
+</html>

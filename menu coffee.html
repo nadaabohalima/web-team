@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coffee Menu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+display:flex;
+height:100vh;
+}
+
+
+.left{
+width:40%;
+background:#0d0603;
+color:white;
+padding:60px 50px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.title{
+font-size:48px;
+font-weight:300;
+margin-bottom:10px;
+}
+
+.line{
+width:150px;
+height:2px;
+background:#ccc;
+margin:20px 0 40px 0;
+}
+
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+margin:14px 0;
+font-size:18px;
+letter-spacing:1px;
+opacity:0.9;
+}
+
+
+.cup{
+margin-top:60px;
+font-size:60px;
+color:#a1683a;
+text-align:center;
+}
+
+
+.right{
+width:60%;
+background:url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") center/cover no-repeat;
+}
+
+
+@media(max-width:900px){
+body{
+flex-direction:column;
+}
+.left,.right{
+width:100%;
+height:50vh;
+}
+.left{
+align-items:center;
+text-align:center;
+}
+.menu-item{
+width:80%;
+}
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="left">
+
+<div class="title">Coffee Menu</div>
+<div class="line"></div>
+
+<div class="menu-item"><span>Americano</span><span>$6.00</span></div>
+<div class="menu-item"><span>Espresso</span><span>$6.00</span></div>
+<div class="menu-item"><span>Cappuccino</span><span>$8.00</span></div>
+<div class="menu-item"><span>Latte</span><span>$6.50</span></div>
+<div class="menu-item"><span>Macchiato</span><span>$7.50</span></div>
+<div class="menu-item"><span>Black Coffee</span><span>$4.35</span></div>
+<div class="menu-item"><span>Hot Chocolate</span><span>$3.80</span></div>
+<div class="menu-item"><span>Milk</span><span>$4.00</span></div>
+
+<div class="cup">☕</div>
+
+</div>
+
+
+<div class="right"></div>
+
+</body>
+</html>
